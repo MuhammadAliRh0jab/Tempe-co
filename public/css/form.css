@@ -1,0 +1,51 @@
+.containerr {
+    width: 100%;
+    display: flex;
+}
+.login {
+    width: 400px;
+}
+
+.container form {
+    width: 100%;
+    align-items: center;
+}
+
+.containerr form label {
+    display: block;
+    font-size: 16px;
+    font-weight: 600;
+    padding: 5px;
+}
+
+.container form input {
+    width: 100%;
+    margin: 2px;
+    border: none;
+    outline: none;
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid gray;
+}
+
+.containerr button {
+    position: relative;
+    display: flex;
+    border: none;
+    outline: none;
+    padding: 8px;
+    width: 80px;
+    background-color: black;
+    color: aliceblue;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 20px;
+    border-radius: 10px;
+    transition: ease-in 0.1s;
+}
+
+.containerr button:hover {
+    background: white;
+    color: black;
+
+}

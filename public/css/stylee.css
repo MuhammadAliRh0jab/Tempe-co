@@ -1,0 +1,218 @@
+@import url('https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Ubuntu', sans-serif;
+}
+h1 {
+    font-size: 50px;
+    line-height: 64px;
+    color: #222;
+}
+h2 {
+    font-size: 46px;
+    line-height: 54px;
+    color: #222;
+}
+h4 {
+    font-size: 20px;
+    color: #222;
+}
+h6 {
+    font-size: 12px;
+    font-weight: 700;
+}
+p {
+    font-size: 16px;
+    color: #465b52;
+    margin: 15px 0 20px 0;
+}
+.section-p1 {
+    padding: 40px 80px;
+}
+.section-m1 {
+    margin: 40px 0;
+}
+body {
+    width: 100%;
+}
+
+#header { 
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 5px 80px;
+    background: #e3e6f3;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    z-index: 999;
+    position: sticky;
+    top: 0;
+    left: 0;
+}
+#navbar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#navbar li {
+    list-style: none;
+    padding: 0 20px;
+    position: relative;
+}
+#navbar li a {
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    color: black;
+    transition: 0.3s ease;
+}
+#navbar li a:hover, #navbar li a.active {
+    color: black;
+}
+#navbar li a.active::after, #navbar li a:hover::after {
+    content: "";
+    width: 30%;
+    height: 2px;
+    background: #222;
+    position: absolute;
+    bottom: -4px;
+    left: 20px;
+}
+#navbar .header-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#hero {
+    width: 100%;
+    background-size: cover;
+    background-position: top 0 right 0 left 100px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    background: #e3e6f3
+}
+#tagline {
+    padding: 0 80px;
+    padding-top: 125px;
+}
+#hero h4 {
+    padding-bottom: 15px;
+}
+#hero h1 {
+    color: black;
+    border-radius: 20px;
+}
+#heroj {
+    padding: 0;
+}
+.btn {
+    display: block;
+    width: 50%;
+    height: 50px;
+    border-radius: 25px;
+    margin: 1rem 0;
+    outline: none;
+    border: none;
+    background-image: linear-gradient(to right, #000000,#969696,#ffffff);
+    cursor: pointer ;
+    color: #fff;
+    text-transform: uppercase;
+    font-family: 'Poppins', sans-serif;
+    background-size: 200%;
+    transition: .5s;
+}
+.btn:hover {
+    background-position: right;
+    color: black;
+}
+.tag {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 20px;
+}
+#feature {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+#feature .fe-box {
+    width: 250px;
+    height: 300px;
+    text-align: center;
+    padding: 25px 15px;
+    box-shadow: 20px 20px 34px rgba(0, 0, 0, 0.08);
+    border: 1px solid #e3e6f3;
+    border-radius: 4px;
+    margin: 15px 0;
+    transition: 0.5s ease;
+}
+#feature .fe-box h6 {
+    font-size: 20px;
+}
+#feature .fe-box img {
+    width: 100%;
+    margin-bottom: 10px;
+}
+#feature .fe-box:hover {
+    box-shadow: 10px 10px 54px rgba(70, 62, 221, 0.5);
+}
+#product1 {
+    text-align: center;
+}
+#product1 .pro-container {
+    display: flex;
+    justify-content: space-around;
+    padding-top: 20px;
+    flex-wrap: wrap;
+}
+#product1 .pro-container .pro {
+    width: 250px;
+    height: 375px;
+    min-width: 250px;
+    padding: 10px 12px;
+    border: 1px solid #2e302e;
+    border-radius: 20px;
+    cursor: pointer;
+    margin: 15px 0;
+    transition: 0.3s ease;
+    position: relative;
+}
+#product1 .pro-container .pro:hover {
+    box-shadow: 20px 20px 30px #969696;
+}
+#product1 .pro-container .pro img {
+    width: 100%;
+    height: 70%;
+    border-radius: 20px;
+}
+#product1 .pro-container .pro .desc {
+    text-align: start;
+    padding-top: 10px;
+}
+#product1 .pro-container .pro .cart {
+    width: 40px;
+    height: 40px;
+    color: white;
+    background-color: black;
+    line-height: 40px;
+    border-radius: 50px;
+    position: absolute;
+    bottom: 20px;
+    right: 10px;
+    transition: 0.3s ease;
+}
+#product1 .pro-container .pro .cart:hover {
+    color: black;
+    background-color: white;
+    line-height: 40px;
+    border-radius: 50px;
+}
+#crtt {
+    height: 30px;
+    width: 200px;
+    font-weight: 700;
+}

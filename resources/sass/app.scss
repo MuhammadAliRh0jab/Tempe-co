@@ -1,0 +1,77 @@
+// Fonts
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap');
+
+// Variables (Customized for Professional Look)
+$font-family-sans-serif: 'Outfit', sans-serif;
+$primary: #000000; // Black
+$secondary: #333333; // Dark Gray
+$success: #000000; // Keep it monochrome
+$body-bg: #ffffff; // White
+
+// Bootstrap
+@import 'bootstrap/scss/bootstrap';
+
+// Custom Professional Styles
+body {
+    -webkit-font-smoothing: antialiased;
+    color: #333;
+}
+
+.glass-nav {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.premium-card {
+    border: none;
+    border-radius: 20px;
+    background: #fff;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    overflow: hidden;
+
+    &:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+    }
+}
+
+.btn-premium {
+    background: #000;
+    color: #fff;
+    border: none;
+    border-radius: 12px;
+    padding: 12px 25px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+
+    &:hover {
+        transform: scale(1.02);
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        color: #fff;
+    }
+}
+
+.hero-section {
+    position: relative;
+    padding: 120px 0;
+    background: #fff;
+    overflow: hidden;
+
+    &::after {
+        content: '';
+        position: absolute;
+        top: -10%;
+        right: -10%;
+        width: 40%;
+        height: 60%;
+        background: radial-gradient(circle, rgba(0, 0, 0, 0.05) 0%, transparent 70%);
+        border-radius: 50%;
+        z-index: 0;
+    }
+}
+
+.z-1 {
+    z-index: 1;
+}
